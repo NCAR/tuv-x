@@ -70,4 +70,5 @@ interest through simple configuration options.
    api/index
    contributing/index
    citation
+   changelog
 
