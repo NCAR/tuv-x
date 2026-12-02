@@ -22,12 +22,12 @@ namespace tuvx
     {
     }
 
-    T &operator()(std::size_t i, std::size_t j)
+    T& operator()(std::size_t i, std::size_t j)
     {
       return data_[index(i, j)];
     }
 
-    const T &operator()(std::size_t i, std::size_t j) const
+    const T& operator()(std::size_t i, std::size_t j) const
     {
       return data_[index(i, j)];
     }
@@ -58,11 +58,11 @@ namespace tuvx
       return data_.end();
     }
 
-    std::vector<T> &AsVector()
+    std::vector<T>& AsVector()
     {
       return data_;
     }
-    const std::vector<T> &AsVector() const
+    const std::vector<T>& AsVector() const
     {
       return data_;
     }

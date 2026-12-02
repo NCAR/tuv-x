@@ -10,7 +10,7 @@ TEST(Array2D, Constructor)
   EXPECT_EQ(a.Size1(), 2);
   EXPECT_EQ(a.Size2(), 3);
   int count = 10;
-  for (auto &x : a)
+  for (auto& x : a)
   {
     x = count++;
   }

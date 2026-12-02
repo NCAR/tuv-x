@@ -11,7 +11,7 @@ TEST(Array3D, Constructor)
   EXPECT_EQ(a.Size2(), 3);
   EXPECT_EQ(a.Size3(), 4);
   int count = 10;
-  for (auto &x : a)
+  for (auto& x : a)
   {
     x = count++;
   }
